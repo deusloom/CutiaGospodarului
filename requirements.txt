@@ -1,0 +1,7 @@
+django>=4.2,<5.1
+pillow
+django-ckeditor
+django-crispy-forms
+crispy-bootstrap5
+gunicorn
+whitenoise
